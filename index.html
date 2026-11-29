@@ -89,31 +89,37 @@
     <article class="hl">
       <div class="hl-head">
         <span class="venue">Astronomy &amp; Astrophysics, 714, A5 (2026)</span>
-        <h3>RGC: a semi-supervised deep-learning classifier for bent radio galaxies</h3>
+        <h3>RGC: a semi-supervised multiclass classifier for radio galaxies</h3>
         <p class="authors">M. S. Hossain, M. S. H. Shahal, K. M. B. Asad, et al., including <b>D. P. Guha</b></p>
       </div>
+      <div class="hl-main">
+        <a class="preview" href="https://arxiv.org/pdf/2510.22190" target="_blank" rel="noopener" title="Open the paper (PDF)">
+          <img src="assets/images/rgc_abstract.svg" alt="First page and abstract of the RGC paper" loading="lazy">
+          <span>Paper, first page (arXiv version)</span>
+        </a>
       <div class="hl-body">
         <div>
           <h4>Question</h4>
-          <p>Wide-angle tail (WAT) and narrow-angle tail (NAT) radio galaxies trace dense environments in galaxy groups and clusters. No machine-learning classifier of these bent sources had been trained on both unlabeled data and purely visually inspected labels.</p>
+          <p>Bent radio galaxies, wide-angle tails (WATs) and narrow-angle tails (NATs), trace dense environments in galaxy groups and clusters, yet no multiclass classifier separated them from straight Fanaroff-Riley types (FRI, FRII) using visually inspected labels and unlabeled data.</p>
         </div>
         <div>
           <h4>Approach</h4>
-          <p>The RGC Python package provides two labeled datasets of 639 WATs and NATs from a visually inspected catalog, and a semi-supervised classifier that combines the self-supervised BYOL framework with rotation-equivariant E2CNN networks and uses 20,000 unlabeled radio galaxies.</p>
+          <p>FIRST-2060, a four-class labeled data set of 2060 radio galaxies (FRI, FRII, WAT, NAT) built from three public catalogs by multi-tier visual inspection, and the semi-supervised RGC 1.0 model, which combines the self-supervised BYOL framework with an E(2)-equivariant CNN pre-trained on 20,000 unlabeled sources, benchmarked against five supervised models with 5-fold cross-validation and Grad-CAM.</p>
         </div>
         <div>
           <h4>Result</h4>
-          <p>Accuracy of 88.88%, with F1-scores of 0.90 for WATs and 0.85 for NATs on VLA images.</p>
+          <p>RGC and ConvNeXT form the top tier (macro-F1 0.79 &plusmn; 0.02 and 0.80 &plusmn; 0.02); RGC is the only model whose attention maps follow the lobes, jets and bends of the sources.</p>
         </div>
         <div>
           <h4>My contribution</h4>
-          <p>Dataset and catalog curation (cross-matching and source validation), and revision of the paper in response to the referee comments.</p>
+          <p>Dataset and catalog curation (cross-matching and source validation) and revision of the paper in response to the referee comments.</p>
         </div>
+      </div>
       </div>
       <div class="hl-links">
         <a href="https://doi.org/10.1051/0004-6361/202557828" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>
         <a href="https://arxiv.org/abs/2510.22190" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> arXiv:2510.22190</a>
-        <a href="https://cassa.site/entry/rgc/" target="_blank" rel="noopener"><i class="fas fa-satellite-dish"></i> Project page</a>
+        <a href="https://cassa.bd/research/projects/rgc-1/" target="_blank" rel="noopener"><i class="fas fa-satellite-dish"></i> Project page</a>
       </div>
     </article>
 
@@ -123,6 +129,11 @@
         <h3>PIE-ADA: physics-informed data augmentation for transient classification</h3>
         <p class="authors"><b>D. P. Guha</b>, F. Tabassum</p>
       </div>
+      <div class="hl-main">
+        <a class="preview" href="https://arxiv.org/pdf/2606.29367" target="_blank" rel="noopener" title="Open the paper (PDF)">
+          <img src="assets/images/pieada_abstract.svg" alt="First page and abstract of the PIE-ADA paper" loading="lazy">
+          <span>Paper, first page (arXiv version)</span>
+        </a>
       <div class="hl-body">
         <div>
           <h4>Question</h4>
@@ -130,16 +141,17 @@
         </div>
         <div>
           <h4>Approach</h4>
-          <p>Synthetic light curves generated with physically motivated transformations (cosmological time dilation, wavelength-dependent dust extinction, correlated noise and phase shifts); 271 features from six passbands; an ensemble of gradient-boosted classifiers on the 14-class PLAsTiCC data set.</p>
+          <p>Synthetic light curves generated with physically motivated transformations (cosmological time dilation, wavelength-dependent dust extinction, correlated noise and phase shifts); 271 features from six passbands; five classifiers compared with stratified 5-fold cross-validation on the 14-class PLAsTiCC data set.</p>
         </div>
         <div>
           <h4>Result</h4>
-          <p>Weighted log loss of 0.5763 &plusmn; 0.0083 and accuracy of 80.33%, with classification of one object in less than 0.05 s, suitable for real-time alert streams.</p>
+          <p>LightGBM performed best, with a weighted log loss of 0.5763 &plusmn; 0.0083 and accuracy of 80.33%, and classification of one object in less than 0.05 s, suitable for real-time alert streams.</p>
         </div>
         <div>
           <h4>My contribution</h4>
           <p>Design and implementation of the full method and analysis (undergraduate thesis, supervised by Fariya Tabassum).</p>
         </div>
+      </div>
       </div>
       <div class="hl-links">
         <a href="https://doi.org/10.1109/QPAIN69676.2026.11546175" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>

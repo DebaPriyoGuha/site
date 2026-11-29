@@ -39,7 +39,7 @@
   },
   "org_website": "https://cassa.site/",
   "points": [
-    "RGC v1.0: Joined near completion; currently addressing peer reviewer comments from the journal committee and assisting in dataset re-preparation for resubmission to Astronomy & Astrophysics",
+    "RGC v1.0 (published, Astronomy & Astrophysics 714, A5, 2026): dataset and catalog curation (cross-matching, source validation) and revision in response to referee comments",
     "RGC v2.0 Project: Developing hierarchical radio AGN classifier for bent morphologies (WAT, NAT) using 20,000+ images from LOFAR/LoTSS (144 MHz) and VLA/FIRST (1.4 GHz) surveys",
     "Implementing semi-supervised learning frameworks and spurious source filtering algorithms for radio astronomical surveys",
     "Vision LLM for Multi-Wavelength Astronomy: Building multimodal AI system ingesting galaxy images across optical, IR, radio, and X-ray bands for automated astrophysical characterization",

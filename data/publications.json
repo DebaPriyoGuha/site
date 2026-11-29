@@ -16,26 +16,19 @@
           "arxiv": "2606.29367",
           "abstract": "The upcoming Large Synoptic Survey Telescope (LSST) is expected to observe approximately 10 million astronomical transient events per night, creating an urgent need for automated classification. PIE-ADA generates physically realistic synthetic light curves using astrophysically motivated transformations: correlated noise injection, cosmological time dilation, wavelength-dependent dust extinction, and observation phase shifting. Evaluated on the PLAsTiCC dataset (7,848 original objects augmented to 8,148 across 14 classes), LightGBM achieved a weighted log loss of 0.5763 (±0.0083) and 80.33% accuracy, improving over baselines by 24–49%. The full pipeline completes in under 37 minutes with per-object classification in less than 0.05 seconds, making it suitable for real-time LSST alert processing.",
           "contribution": null
-        }
-      ]
-    },
-    {
-      "id": "under_review",
-      "label": "Accepted",
-      "icon": "fas fa-check-circle",
-      "publications": [
+        },
         {
           "id": 2,
           "title": "RGC: A Radio AGN Classifier Based on Deep Learning. I. A Semi-Supervised Multi-Class Model for VLA Images",
           "authors": "M. S. Hossain, M. S. H. Shahal, K. M. B. Asad, P. Saikia, A. Khan, F. Akter, A. A. Ali, M. A. Amin, <strong>D. P. Guha</strong>, M. Hasan, M. O. B. Jihad, A. Momen, S. Sen, A. K. M. M. Rahman",
-          "venue": "Accepted in Astronomy & Astrophysics (©ESO 2026), Sect. 15 (Numerical methods and codes); accepted 17 July 2026",
-          "status": "accepted",
-          "status_label": "Accepted",
+          "venue": "Astronomy & Astrophysics, 714, A5 (2026)",
+          "status": "published",
+          "status_label": "Published",
           "role": "Co-author",
           "doi": "https://doi.org/10.1051/0004-6361/202557828",
           "arxiv": "2510.22190",
           "abstract": "Wide-angle tail (WAT) and narrow-angle tail (NAT) radio active galactic nuclei (RAGNs) are key tracers of dense environments in galaxy groups and clusters, yet no machine-learning classifier of bent RAGNs has been trained using both unlabeled data and purely visually inspected labels. We release the RGC Python package, which includes two newly preprocessed labeled datasets of 639 WATs and NATs derived from a publicly available catalog of visually inspected sources, along with a semi-supervised RGC model that leverages 20,000 unlabeled RAGNs. The RGC model integrates the self-supervised framework BYOL with E2CNN to form a semi-supervised binary classifier, attaining an accuracy of 88.88% with F1-scores of 0.90 for WATs and 0.85 for NATs.",
-          "contribution": "Contributed to dataset curation and catalogue preparation (cross-matching, source validation) and to addressing peer-reviewer comments; paper accepted at A&A on 17 July 2026"
+          "contribution": "Contributed to dataset curation and catalogue preparation (cross-matching, source validation) and to addressing peer-reviewer comments"
         }
       ]
     },

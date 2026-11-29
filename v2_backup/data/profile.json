@@ -1,0 +1,144 @@
+{
+  "name": "Deba Priyo Guha",
+  "tagline": "Observational Cosmology · Astrophysics · ML",
+  "location": "Chattogram-4202, Bangladesh",
+  "email": "debapriyoguha@gmail.com",
+  "phone": "+880-1820-886459",
+  "website": "https://debapriyoguha.github.io/site/",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/debapriyo-guha/",
+    "github": "https://github.com/DebaPriyoGuha",
+    "researchgate": "https://www.researchgate.net/profile/Deba-Priyo-Guha"
+  },
+  "summary": [
+    "I am an observational cosmologist and astrophysicist-in-training working at the intersection of supernova cosmology, time-domain astronomy, and machine learning. My research centers on Type Ia supernovae as standardizable candles, the same tools used in the 2011 Nobel Prize-winning discovery of the accelerating expansion of the Universe, with a focus on understanding how host galaxy stellar populations bias their luminosity and affect precision cosmological measurements.",
+    "At CASSA (IUB), under Dr. Syed Ashraf Uddin, I investigate how host galaxy age correlates with SN Ia Hubble residuals using spectral energy distribution fitting on the CSP and SDSS photometric samples, directly addressing the 5σ Hubble tension between early- and late-universe probes of H₀. I build end-to-end Bayesian inference pipelines (Nautilus, MultiNest) and work with real survey photometry to constrain dark energy and test extensions of ΛCDM.",
+    "I also work on radio galaxy morphology classification (RGC, CASSA) and lunar hyperspectral mineralogy from Chandrayaan-1 M³ data (LunaXNet), applying deep learning where traditional methods fail. My published work (PIE-ADA, IEEE QPAIN 2026) demonstrates physics-informed ensemble learning for photometric transient classification across 14 astrophysical classes using the PLAsTiCC dataset.",
+    "Selected for the Bangladesh National Team for the International Olympiad on Astronomy & Astrophysics (IOAA 2017). I aim to pursue a PhD in observational cosmology or time-domain astrophysics, contributing to next-generation surveys (LSST/Rubin, Roman) that will transform our understanding of dark energy and the fate of the Universe."
+  ],
+  "research_interests": {
+    "primary": [
+      "Observational Cosmology & Dark Energy",
+      "Type Ia Supernovae & Hubble Tension",
+      "Time-Domain Astronomy",
+      "Radio Galaxy Morphology & AGN",
+      "Machine Learning in Astrophysics",
+      "Multi-Messenger & Multi-Wavelength Astronomy"
+    ],
+    "specific": [
+      "SN Ia luminosity standardization and host galaxy stellar population bias",
+      "Hubble constant tension (H₀ discrepancy) and ΛCDM extensions",
+      "Bayesian SED fitting and stellar population synthesis (BAGPIPES, CIGALE)",
+      "Photometric classification of transients for LSST/Rubin alert streams",
+      "Radio AGN morphology: FR I/II, WAT, NAT classification with deep learning",
+      "Gravitational wave multi-messenger counterpart identification (kilonovae)",
+      "Cosmic distance ladder: Cepheids, TRGB, and type Ia calibration",
+      "Lunar and planetary hyperspectral mineralogy (Chandrayaan-1 M³)",
+      "Physics-informed and interpretable AI for scientific discovery",
+      "Large-scale structure and galaxy evolution across cosmic time"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Bengali",
+      "level": "Native",
+      "note": "Full professional proficiency in reading, writing, and speaking"
+    },
+    {
+      "name": "English",
+      "level": "Fluent",
+      "note": "Advanced academic and professional proficiency",
+      "test": "IELTS Academic",
+      "scores": {
+        "overall": 7.0,
+        "listening": 8.0,
+        "reading": 7.5,
+        "writing": 6.5,
+        "speaking": 6.0
+      },
+      "test_date": "22 September 2025"
+    },
+    {
+      "name": "Hindi",
+      "level": "Advanced (Passive)",
+      "note": "Advanced listening and speaking; comfortable in informal contexts; limited formal writing"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Martial Arts",
+      "icon": "fas fa-fist-raised",
+      "desc": "Practicing for physical fitness, discipline, and self-defense; completed Self Defence Training at Chittagong Kick-Boxing Wushu Academy (CKBWUA)"
+    },
+    {
+      "name": "Whistling Melodies",
+      "icon": "fas fa-music",
+      "desc": "Skilled at whistling complex musical compositions including classical music, film songs, and contemporary pieces"
+    },
+    {
+      "name": "Late Night Street Exploration",
+      "icon": "fas fa-moon",
+      "desc": "Enjoying peaceful late-night walks through city streets for reflection, mental relaxation, and creative problem-solving"
+    },
+    {
+      "name": "Astrophotography",
+      "icon": "fas fa-camera",
+      "desc": "Photography with special interest in night sky and astronomical imaging"
+    },
+    {
+      "name": "Competitive Archery",
+      "icon": "fas fa-bullseye",
+      "desc": "Active competitive member at CTG Archery Club; 5th position at 2nd Chittagong Open Archery Championship; Trainer for newcomers and national preparation (Jan 2026–Present)"
+    }
+  ],
+  "contact_links": [
+    {
+      "label": "Email",
+      "value": "debapriyoguha@gmail.com",
+      "href": "mailto:debapriyoguha@gmail.com",
+      "icon": "fas fa-envelope"
+    },
+    {
+      "label": "Phone",
+      "value": "+880-1820-886459",
+      "href": "tel:+8801820886459",
+      "icon": "fas fa-phone"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "debapriyo-guha",
+      "href": "https://www.linkedin.com/in/debapriyo-guha/",
+      "icon": "fab fa-linkedin"
+    },
+    {
+      "label": "GitHub",
+      "value": "DebaPriyoGuha",
+      "href": "https://github.com/DebaPriyoGuha",
+      "icon": "fab fa-github"
+    },
+    {
+      "label": "ResearchGate",
+      "value": "Deba-Priyo-Guha",
+      "href": "https://www.researchgate.net/profile/Deba-Priyo-Guha",
+      "icon": "fab fa-researchgate"
+    },
+    {
+      "label": "IUB Email",
+      "value": "dguha@iub.edu.bd",
+      "href": "mailto:dguha@iub.edu.bd",
+      "icon": "fas fa-envelope"
+    },
+    {
+      "label": "ORCID",
+      "value": "0009-0003-8748-1491",
+      "href": "https://orcid.org/0009-0003-8748-1491",
+      "icon": "fab fa-orcid"
+    },
+    {
+      "label": "Website",
+      "value": "debapriyoguha.github.io/site",
+      "href": "https://debapriyoguha.github.io/site/",
+      "icon": "fas fa-globe"
+    }
+  ]
+}

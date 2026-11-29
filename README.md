@@ -1,90 +1,25 @@
-# Deba Priyo Guha — Astrophysics Portfolio
+# Deba Priyo Guha: Academic Website
 
-Personal academic website for PhD applications. Live at **[debapriyoguha.github.io/site](https://debapriyoguha.github.io/site/)**.
+Personal academic website. Live at **[debapriyoguha.github.io/site](https://debapriyoguha.github.io/site/)**.
 
-Dark navy sidebar + white content — optimized for a PhD astrophysics applicant audience.
-
----
-
-## Color Palette
-
-| Token | Hex | Usage |
-|-------|-----|-------|
-| `--navy`    | `#0f172a` | Sidebar background |
-| `--sky`     | `#0ea5e9` | Links, active states, accents |
-| `--sky-d`   | `#0284c7` | Hover state for links |
-| `--sky-pp`  | `#f0f9ff` | Card/badge pale fills |
-| `--gold`    | `#d97706` | Awards, honors |
-| `--bg`      | `#ffffff` | Main background |
-| `--bg-2`    | `#f8fafc` | Card/section alternates |
-
----
-
-## File Structure
+## Structure
 
 ```
 site/
-├── index.html
-├── css/style.css
-├── js/main.js              # All section loaders
-├── data/                   # ← Edit these to update content
-│   ├── profile.json        # About, summary, languages, interests, contact
-│   ├── education.json
-│   ├── experience.json
-│   ├── publications.json   # Grouped: published / under_review / in_prep_*
-│   ├── projects.json
-│   ├── skills.json
-│   ├── awards.json
-│   ├── leadership.json
-│   └── certifications.json
-├── assets/
-│   ├── images/profile.jpg
-│   ├── images/favicon.png
-│   └── resume.pdf
-├── v1_backup/              # Previous version (cream/blue/dark-mode design)
-└── README.md
+├── index.html          all page content (edit here)
+├── css/academic.css    layout and colors
+├── assets/             CV (PDF) and images
+└── v2_backup/          previous version of the site
 ```
 
----
+## Updating
 
-## Running Locally
+- Text, publications and experience: edit `index.html`.
+- CV: replace `assets/DebaPriyoGuha_CV_2026.pdf` (same file name).
+- Colors: green and yellow palette, defined at the top of `css/academic.css`.
 
-```bash
-python -m http.server 8000
-# open http://localhost:8000
-```
+Pushing to `main` publishes the site through GitHub Pages.
 
----
+## License
 
-## Updating Content
-
-All content is in `data/`. Edit the relevant JSON file — no HTML changes needed.
-
-**Publications** use a `groups` structure:
-```json
-{
-  "groups": [
-    {
-      "id": "published",
-      "label": "Published & Accepted",
-      "icon": "fas fa-check-circle",
-      "publications": [ { "title": "...", "status": "published", "doi": "...", "arxiv": "..." } ]
-    }
-  ]
-}
-```
-`status` values: `"published"` · `"accepted"` · `"submitted"` · `"preparation"`
-
----
-
-## Deployment
-
-GitHub Pages from `main` branch root.
-Live: `https://debapriyoguha.github.io/site/`
-
----
-
-## Author
-
-**Deba Priyo Guha** — ML Researcher · Astrophysics  
-[debapriyoguha@gmail.com](mailto:debapriyoguha@gmail.com) · [ORCID](https://orcid.org/0009-0003-8748-1491) · [LinkedIn](https://www.linkedin.com/in/debapriyo-guha/)
+See [LICENSE](LICENSE).

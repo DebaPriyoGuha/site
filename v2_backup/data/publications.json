@@ -1,0 +1,113 @@
+{
+  "groups": [
+    {
+      "id": "published",
+      "label": "Published",
+      "icon": "fas fa-check-circle",
+      "publications": [
+        {
+          "id": 1,
+          "title": "PIE-ADA: Physics-Informed Ensemble with Adaptive Data Augmentation for Photometric Transient Classification",
+          "authors": "<strong>D. P. Guha</strong>, F. Tabassum",
+          "venue": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN 2026), IEEE, 2026",
+          "status": "published",
+          "role": "First Author",
+          "doi": "https://doi.org/10.1109/QPAIN69676.2026.11546175",
+          "arxiv": "2606.29367",
+          "abstract": "The upcoming Large Synoptic Survey Telescope (LSST) is expected to observe approximately 10 million astronomical transient events per night, creating an urgent need for automated classification. PIE-ADA generates physically realistic synthetic light curves using astrophysically motivated transformations: correlated noise injection, cosmological time dilation, wavelength-dependent dust extinction, and observation phase shifting. Evaluated on the PLAsTiCC dataset (7,848 original objects augmented to 8,148 across 14 classes), LightGBM achieved a weighted log loss of 0.5763 (±0.0083) and 80.33% accuracy, improving over baselines by 24–49%. The full pipeline completes in under 37 minutes with per-object classification in less than 0.05 seconds, making it suitable for real-time LSST alert processing.",
+          "contribution": null
+        },
+        {
+          "id": 2,
+          "title": "RGC: A Radio AGN Classifier Based on Deep Learning. I. A Semi-Supervised Multi-Class Model for VLA Images",
+          "authors": "M. S. Hossain, M. S. H. Shahal, K. M. B. Asad, P. Saikia, A. Khan, F. Akter, A. A. Ali, M. A. Amin, <strong>D. P. Guha</strong>, M. Hasan, M. O. B. Jihad, A. Momen, S. Sen, A. K. M. M. Rahman",
+          "venue": "Astronomy & Astrophysics, 714, A5 (2026)",
+          "status": "published",
+          "status_label": "Published",
+          "role": "Co-author",
+          "doi": "https://doi.org/10.1051/0004-6361/202557828",
+          "arxiv": "2510.22190",
+          "abstract": "Wide-angle tail (WAT) and narrow-angle tail (NAT) radio active galactic nuclei (RAGNs) are key tracers of dense environments in galaxy groups and clusters, yet no machine-learning classifier of bent RAGNs has been trained using both unlabeled data and purely visually inspected labels. We release the RGC Python package, which includes two newly preprocessed labeled datasets of 639 WATs and NATs derived from a publicly available catalog of visually inspected sources, along with a semi-supervised RGC model that leverages 20,000 unlabeled RAGNs. The RGC model integrates the self-supervised framework BYOL with E2CNN to form a semi-supervised binary classifier, attaining an accuracy of 88.88% with F1-scores of 0.90 for WATs and 0.85 for NATs.",
+          "contribution": "Contributed to dataset curation and catalogue preparation (cross-matching, source validation) and to addressing peer-reviewer comments"
+        }
+      ]
+    },
+    {
+      "id": "in_prep_first",
+      "label": "In Preparation (First Author)",
+      "icon": "fas fa-pen",
+      "publications": [
+        {
+          "id": 3,
+          "title": "LunaXNet: A Dual-Path Hyperspectral AI Framework for Lunar Mineral Mapping with Explainability and Uncertainty Estimation",
+          "authors": "<strong>D. P. Guha</strong>, M. A. Y. Srizon, et al.",
+          "venue": "Target Journal: IEEE Transactions on Geoscience and Remote Sensing",
+          "status": "preparation",
+          "role": "First Author",
+          "abstract": "We present LunaXNet, a dual-path deep-learning framework that maps lunar minerals from Chandrayaan-1 Moon Mineralogy Mapper (M3) reflectance across three geologically distinct regions (Copernicus Crater, Oceanus Procellarum, and the South Pole-Aitken Basin). A learned M3-specific denoiser (LunaSense) cleans each spectrum, and a shared CVAE with a transformer refiner compresses the 73 usable bands into a small latent code read by two paths: a classical path (PCA + NMF + GMM) and a deep path (a Spectral Swin-UNet trained under weak supervision), enabling a fair classical-vs-deep comparison in one latent space. Each cluster is named from its 1 and 2 µm band parameters (depth, centre, area ratio) measured on the denoised reflectance and matched to a real laboratory spectral library. The classical clusters are well separated (silhouette 0.43–0.69, Davies-Bouldin < 0.70), and the Swin-UNet reproduces them with high spatial agreement (mean Dice 0.93); trained on weak GMM labels, this agreement measures consistency with the classical teacher rather than ground-truth accuracy. All eleven clusters resolve to high-calcium pyroxene and align as a space-weathering maturity gradient from fresh mare basalt to mature soil. Two Apollo landing sites (12 and 15), withheld from all training, fall in high-calcium pyroxene classes consistent with their known mare-basalt samples. Spectral Grad-CAM and Monte Carlo Dropout provide band-level explanations and per-pixel uncertainty maps; all code, weights, and intermediate datasets are public.",
+          "status_note": "Experiments complete and validated on withheld Apollo sites; manuscript in preparation for submission",
+          "contribution": null
+        },
+        {
+          "id": 4,
+          "title": "Probing Systematic Biases in Type Ia Supernova Standardisation: Host Galaxy Dependencies, Local Environment Effects, and Cross-Calibration of Light-Curve Fitters",
+          "authors": "<strong>D. P. Guha</strong>, S. A. Uddin",
+          "venue": "Target Journal: Astronomy & Astrophysics",
+          "status": "preparation",
+          "role": "First Author",
+          "abstract": "We re-analyse host galaxy stellar population ages of Type Ia supernovae from Rose et al. (2019) using Nautilus neural-network nested sampling in place of emcee MCMC, with bit-identical likelihood and priors. We investigate systematic biases in SN Ia standardisation arising from sampler choice and identified a +0.776 ± 0.289 Gyr offset (2.69σ) between Nautilus and MCMC ages across N=98 host galaxies. We develop a Bayesian SED-fitting pipeline (BAGPIPES + Nautilus) and apply the Uddin et al. (2017) intrinsic scatter formalism to quantify the host galaxy age step in SN Ia Hubble residuals, investigating correlations with light-curve parameters across young/old host subsamples.",
+          "status_note": "Bayesian host galaxy age analysis complete (N=98 SDSS + 126 CSP); manuscript drafting underway",
+          "contribution": null
+        }
+      ]
+    },
+    {
+      "id": "in_prep_coauthor",
+      "label": "In Preparation (Co-Author)",
+      "icon": "fas fa-users",
+      "publications": [
+        {
+          "id": 5,
+          "title": "RGC v2.0: Hierarchical Multi-Class Classification of Radio AGN Morphologies",
+          "authors": "M. S. H. Shahal, A. Khan, <strong>D. P. Guha</strong>, K. M. B. Asad, et al.",
+          "venue": "Target Journal: Astronomy & Astrophysics",
+          "status": "preparation",
+          "role": "Co-author",
+          "abstract": "We present RGC v2.0, an extended version of the Radha Gobinda Chandra radio galaxy classifier, featuring hierarchical multi-class classification of radio AGN morphologies including FRI, FRII, WAT, NAT, Compact, and Hybrid types. The framework processes images from LOFAR/LoTSS (144 MHz) and VLA/FIRST (1.4 GHz) surveys using semi-supervised CNN architecture.",
+          "contribution": "Semi-supervised learning implementation, bent morphology classification (WAT/NAT), data preprocessing pipeline development, model training and validation"
+        },
+        {
+          "id": 6,
+          "title": "Vision-Language Models for Multi-Wavelength Galaxy Characterization",
+          "authors": "M. S. Hossain, et al., <strong>D. P. Guha</strong>, K. M. B. Asad, et al.",
+          "venue": "Target Journal: The Astrophysical Journal Supplement Series",
+          "status": "preparation",
+          "role": "Co-author",
+          "abstract": "We present a multimodal AI system leveraging Vision-Language Models for automated characterization of galaxies across multiple wavelengths. The system ingests galaxy images from optical (Pan-STARRS, SDSS), infrared (WISE), radio (LOFAR, VLA), and X-ray surveys to generate comprehensive astrophysical descriptions and classifications.",
+          "contribution": "Vision LLM pipeline development, multi-wavelength data integration, automated description generation system"
+        },
+        {
+          "id": 7,
+          "title": "GAN-Enhanced Gastrointestinal Disease Classification with Dual-Stage Preprocessing and Interpretable Post-Processing Framework",
+          "authors": "T. Sabira, <strong>D. P. Guha</strong>, M. A. Y. Srizon, et al.",
+          "venue": "Target Journal: Medical Image Analysis (Elsevier)",
+          "status": "preparation",
+          "role": "Co-author",
+          "abstract": "We propose a comprehensive pipeline integrating dual-stage preprocessing, StyleGAN2-ADA based data augmentation, a multi-architecture ensemble (EfficientNetV2, ResNet152, ViT), and interpretable post-processing via Grad-CAM and SHAP. Our framework achieves 96.2% accuracy across 8 gastrointestinal disease classes. Grad-CAM heatmaps align with expert-identified pathological features in 91% of cases.",
+          "contribution": "GAN implementation and training, synthetic data quality assessment, ensemble model integration, Grad-CAM visualization, literature review, manuscript co-writing"
+        },
+        {
+          "id": 8,
+          "title": "Physics-Inspired Multimodal Emotion Recognition for Telemedicine Triage",
+          "authors": "S. Rezwana, <strong>D. P. Guha</strong>",
+          "venue": "Target: Upcoming IEEE international conference (2027)",
+          "status": "preparation",
+          "role": "Co-author",
+          "abstract": "We present a physics-inspired multimodal emotion recognition framework for telemedicine triage using the MELD dataset, mapping emotions to clinical risk levels. Key contributions include the Telehealth Acoustic Augmentation Bank (TAAB) and a physics-aware loss function incorporating temporal and spectral smoothness constraints. The fusion model (BERT + TAAB + physics-loss CNN) achieves superior performance on high-risk emotion detection.",
+          "status_note": "Implementation in progress; experiments 30% complete",
+          "contribution": "TAAB design and implementation, physics-aware loss function formulation, ablation studies, related work on physics-informed neural networks and audio augmentation, discussion section co-writing"
+        }
+      ]
+    }
+  ]
+}
